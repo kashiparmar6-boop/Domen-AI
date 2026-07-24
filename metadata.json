@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AI Ecosystem",
+  "description": "A complete roadmap from AI research and infrastructure to intelligent applications and responsible AI governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
